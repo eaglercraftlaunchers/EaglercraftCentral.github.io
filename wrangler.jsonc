@@ -1,0 +1,14 @@
+// Cloudflare Workers settings, for the "Create application > Import a repository" setup.
+// Build command: leave empty   Deploy command: npx wrangler deploy
+// The site is only static files, so there's no Worker script: Cloudflare serves the repo as it is,
+// minus the files listed in .assetsignore.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "eaglercraftcentral",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
